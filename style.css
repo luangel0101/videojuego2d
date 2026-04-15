@@ -1,0 +1,56 @@
+body {
+    background: url('assets/fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+canvas {
+    border: 3px solid white;
+    cursor: crosshair;
+}
+
+/* MENU */
+.menu {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* HUD */
+.hud {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.sep {
+    color: white;
+    margin: 0 8px;
+}
+
+/* etiquetas */
+.label {
+    font-weight: bold;
+    margin-right: 4px;
+    text-shadow: 0 0 5px black;
+}
+
+/* puntos */
+.puntos-label { color: #ffd700; }
+.puntos { color: #ffea70; }
+
+/* oleadas */
+.oleadas-label { color: #00d4ff; }
+.oleadas { color: #66e6ff; }
+
+/* vida */
+.vida-label { color: #00ff6a; }
+.vida { color: #7dffb1; }
+
+/* zombies */
+.zombies-label { color: #ff3b3b; }
+.zombies { color: #ff7a7a; }
