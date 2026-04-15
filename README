@@ -1,0 +1,81 @@
+🧟 Zombie Horde
+
+🎮 Descripción
+
+Zombie Horde es un videojuego 2D desarrollado con HTML, CSS y JavaScript utilizando la API Canvas.
+El jugador debe sobrevivir a oleadas de zombies que aumentan progresivamente en dificultad.
+
+🧠 Contexto
+
+Este proyecto fue creado como práctica de desarrollo web interactivo y lógica de videojuegos sin usar motores como Unity o Unreal Engine.
+
+Se enfoca en:
+
+Renderizado 2D en tiempo real
+Control de eventos del teclado y mouse
+IA básica de enemigos
+Sistema de oleadas progresivas
+🎯 Objetivo
+Sobrevivir el mayor número de oleadas posibles
+Eliminar todos los zombies en cada ronda
+Mantener la vida del jugador
+Obtener la mayor puntuación posible
+📚 Justificación
+
+Este videojuego demuestra cómo es posible construir un sistema completo de juego usando únicamente tecnologías web.
+
+Sirve para aprender:
+
+Programación en JavaScript
+Uso de Canvas API
+Colisiones y física básica
+Lógica de videojuegos (game loops, spawn, IA simple)
+🎮 Controles
+Acción	Control
+Mover jugador	W A S D
+Disparar	Click izquierdo (mantener)
+Apuntar	Mouse
+🧟 Mecánicas
+Oleadas de zombies que aumentan en dificultad
+Zombies persiguen automáticamente al jugador
+Cada oleada se completa al eliminar todos los enemigos
+Sistema de vida del jugador
+Puntuación por eliminaciones
+📈 Progresión
+Cada oleada aumenta el número de zombies
+Incremento de dificultad progresiva
+Mayor velocidad de enemigos en niveles altos
+Pausa entre oleadas
+🔊 Audio
+Música de fondo en loop
+Se activa al iniciar el juego (por políticas del navegador)
+📁 Estructura del proyecto
+videojuego2d/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── fondo.jpg
+    ├── zombie.png
+    ├── jugador.png
+    ├── bala.png
+    ├── explosion.png
+    ├── cursor.png
+    ├── musica.mp3
+    └── favicon.ico
+🚀 Ejecución
+Descargar o clonar el repositorio
+Abrir index.html en el navegador
+Presionar Jugar
+Sobrevive a las oleadas 🧟
+🧠 Conclusiones
+
+Este proyecto permitió aplicar conceptos clave de desarrollo de videojuegos como:
+
+Lógica de juego en tiempo real
+Manejo de eventos de usuario
+Sistemas de enemigos y oleadas
+Renderizado en Canvas
+Se logró construir un videojuego funcional, escalable y totalmente jugable en navegador.
